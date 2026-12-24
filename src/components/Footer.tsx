@@ -121,14 +121,17 @@ export function Footer() {
             >
               Cookie Policy
             </Link>
-            <a
-              href="https://www.hueness.com/"
-              target="_blank"
-              rel="noreferrer noopener"
-              className="transition-colors hover:text-ink"
-            >
-              Made by Hueness
-            </a>
+            <span>
+              Website by{" "}
+              <a
+                href="https://gubilab.com/"
+                target="_blank"
+                rel="noreferrer noopener"
+                className="transition-colors hover:text-ink"
+              >
+                Gubilab
+              </a>
+            </span>
           </div>
         </div>
       </div>
